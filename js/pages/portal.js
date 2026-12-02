@@ -40,7 +40,7 @@ async function draw() {
     </header>
     <main id="pt-body"></main>
     <footer class="st-foot">
-      <span>© Six Sigma Soccer Goods · Provo &amp; Orem, Utah · Order online, pick up in store</span>
+      <span>© Six Sigma Soccer Goods · Provo, Orem &amp; Lehi, Utah · Order online, pick up in store</span>
       <a href="javascript:void 0" id="pt-staff">SSSG employee? Switch to staff account</a>
     </footer>
   </div>`;
@@ -106,7 +106,7 @@ async function draw() {
     <div class="st-hero-text">
       <span class="st-kicker">Team gear · Custom jerseys · Bundles</span>
       <h1>Gear up for the season.</h1>
-      <p>Order online and pick up at our Provo or Orem store, often the next day. Custom team jerseys are pressed in our own print shop.</p>
+      <p>Order online and pick up at our Provo, Orem or Lehi store, often the next day. Custom team jerseys are pressed in our own print shop.</p>
     </div>${promoHero}
   </section>` : ''}
   <section class="st-wrap">

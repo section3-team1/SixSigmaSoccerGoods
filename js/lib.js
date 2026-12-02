@@ -37,6 +37,8 @@ export async function loadRefs() {
     staff ? sel('customers', '*', (q) => q.order('name')) : Promise.resolve([]),
     staff ? sel('suppliers', '*', (q) => q.order('name')) : Promise.resolve([]),
   ]);
+  const rank = { store: 0, warehouse: 1, qc: 2 };   // stores first, then warehouse, then QC Hold
+  locations.sort((x, y) => (rank[x.kind] ?? 1) - (rank[y.kind] ?? 1) || x.id - y.id);
   Object.assign(S.refs, { locations, items, reasons, settings, bom, customers, suppliers });
 }
 

@@ -71,7 +71,7 @@ function renderLogin() {
     <div class="login-brand">
       <div class="logo big">σ</div>
       <h1>Six Sigma Soccer Goods</h1>
-      <p>Provo · Orem · Warehouse &amp; Print Shop</p>
+      <p>Provo · Orem · Lehi · Warehouse &amp; Print Shop</p>
       <ul class="login-points"><li>Point of sale, orders &amp; returns</li><li>Inventory, production &amp; MRP</li>
       <li>Purchasing, suppliers &amp; financials</li><li>Six Sigma quality analytics</li></ul>
     </div>

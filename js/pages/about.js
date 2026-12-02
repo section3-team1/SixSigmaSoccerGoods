@@ -5,7 +5,7 @@ export async function render(view) {
   view.innerHTML = `
   <div class="grid g2">
     <div class="card"><h3>About this system</h3>
-      <p><b>SSSG ERP</b> is a mini-ERP for <b>Six Sigma Soccer Goods</b>, a fictional soccer retailer with two stores (Provo, Orem) and a warehouse with an in-house print shop
+      <p><b>SSSG ERP</b> is a mini-ERP for <b>Six Sigma Soccer Goods</b>, a fictional soccer retailer with three stores (Provo, Orem, Lehi) and a warehouse with an in-house print shop
       that presses custom team jerseys and assembles bundles. It sells six product families: soccer balls, goalie gloves, jerseys, cleats, shin guards and soccer socks.</p>
       <p>Every module reads and writes the <b>same database</b>. A sale reduces inventory, which moves the reorder point status, which feeds MRP, which creates a purchase order,
       which builds the supplier scorecard and accounts payable. Every number on every screen is computed from stored transactions.</p>
